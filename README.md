@@ -39,6 +39,4 @@ It can help management:
 
 
 
-**Author:** [Your Name]  
-**Tools:** MySQL | MySQL Workbench  
-**Project Type:** SQL Data Analytics Portfolio Project
+
