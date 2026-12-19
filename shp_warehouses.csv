@@ -1,0 +1,25 @@
+warehouse_id,city,state,capacity_parcels_per_day,opened_on
+1,Mumbai,Maharashtra,15000,2020-01-26
+2,Delhi,Delhi,8000,2021-11-17
+3,Bengaluru,Karnataka,12000,2019-11-15
+4,Hyderabad,Telangana,23000,2021-10-03
+5,Chennai,Tamil Nadu,23000,2023-06-28
+6,Kolkata,West Bengal,22000,2022-04-18
+7,Pune,Maharashtra,12000,2018-10-25
+8,Ahmedabad,Gujarat,25000,2021-12-23
+9,Jaipur,Rajasthan,12000,2022-05-18
+10,Lucknow,Uttar Pradesh,9000,2017-06-18
+11,Nagpur,Maharashtra,7000,2017-10-05
+12,Indore,Madhya Pradesh,12000,2017-11-25
+13,Patna,Bihar,15000,2016-02-10
+14,Guwahati,Assam,13000,2022-01-11
+15,Kochi,Kerala,25000,2019-04-08
+16,Coimbatore,Tamil Nadu,17000,2020-04-12
+17,Bhubaneswar,Odisha,23000,2023-08-16
+18,Chandigarh,Punjab,24000,2020-04-30
+19,Surat,Gujarat,6000,2019-05-05
+20,Visakhapatnam,Andhra Pradesh,13000,2020-12-31
+21,Ranchi,Jharkhand,19000,2020-02-24
+22,Raipur,Chhattisgarh,12000,2020-12-17
+23,Ludhiana,Punjab,11000,2021-04-05
+24,Vijayawada,Andhra Pradesh,19000,2018-12-22

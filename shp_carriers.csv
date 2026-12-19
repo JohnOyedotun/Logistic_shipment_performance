@@ -1,0 +1,13 @@
+carrier_id,carrier_name,mode,on_time_target_pct
+1,Nila Logistics 1,Surface,88.7
+2,Tarang Express 2,Surface,95.5
+3,Kiran Logistics 3,Express Air,92.5
+4,Navya Freight 4,Surface,96.7
+5,Kiran Express 5,Surface,92.6
+6,Dhara Movers 6,Express Air,92.6
+7,Dhara Logistics 7,Surface,91.9
+8,Saral Logistics 8,Surface,95.4
+9,Navya Movers 9,Part Truckload,95.9
+10,Saral Express 10,Express Air,89.9
+11,Kiran Express 11,Express Air,92.7
+12,Anant Movers 12,Surface,89.6
